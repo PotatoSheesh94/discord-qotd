@@ -313,5 +313,10 @@
     "question": "If your creative process had a bizarre lost-and-found bin at the end of a hallway, what weird item would you desperately dig through to find first?",
     "hash": "e1f119b584a31f7a51360895b490e7fddabc98a16c5461d281af41b558d28499",
     "date": "2026-11-29"
+  },
+  {
+    "question": "If your creative process had a bizarreLost-and-found bin at the end of a hallway, what weird item would you desperately dig through to find first?",
+    "hash": "faf0f410a988e6c80c51d046e9d68789141354b0c1132c4175b1b76657201598",
+    "date": "2026-12-01"
   }
 ]
